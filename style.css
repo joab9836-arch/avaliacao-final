@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+}
+
+.text {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: clamp(1rem, 5vw, 3rem);
+    background-color: #a7ffc4;
+}
+
+nav {
+    text-align: center;
+    background-color: #9ac9ff;
+    padding: 10px;
+}
+
+nav a {
+    color: #e9dfd9;
+    font-size: 18px;
+    text-decoration: none;
+    margin: 0 25px;
+}
+
+nav a:hover {
+    color: #3a6572;
+}
